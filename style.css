@@ -1,0 +1,41 @@
+body {
+    background-color: #1c1b1b;
+    font-family: 'JetBrains Mono', 'Fira Code', monospace;
+    text-align: center; 
+    color: white;
+}
+
+.sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 200px;
+    height: 100vh;
+    background-color: #141313;
+    border-right: 1px solid #2b2a2a;
+    padding: 24px 16px;
+    box-sizing: border-box;
+}
+
+.sidebar nav {
+    display: flex; 
+    flex-direction: column;
+    gap: 12px;
+    text-align: left;
+}
+
+
+h1 {
+    color: inherit;
+    text-decoration: none;
+}
+
+a {
+   text-decoration: none;
+   color: inherit;
+}
+
+h1 a:hover {
+    color: rgb(121, 121, 121);
+}
+
