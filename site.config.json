@@ -2,7 +2,7 @@
   "title": "durcheinander",
   "lang": "pt-BR",
   "description": "uma bagunça completa; totalmente desfigurado, a ponto de ficar irreconhecível.",
-  "outDir": "dist",
+  "outDir": "docs",
 
   "nav": [
     { "label": "início",   "href": "index.html" },
