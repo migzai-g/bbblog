@@ -1,0 +1,23 @@
+{
+  "title": "durcheinander",
+  "lang": "pt-BR",
+  "description": "uma bagunça completa; totalmente desfigurado, a ponto de ficar irreconhecível.",
+  "outDir": "dist",
+
+  "nav": [
+    { "label": "início",   "href": "index.html" },
+    { "label": "projetos", "href": "projetos.html" },
+    { "label": "estudos",  "href": "estudos.html" },
+    { "label": "sobre",    "href": "sobre.html" }
+  ],
+
+  "contact": [
+    { "label": "e-mail",  "href": "mailto:seuemail@exemplo.com" },
+    { "label": "twitter", "href": "https://x.com/migmoig" }
+  ],
+
+  "sections": [
+    { "key": "projetos", "title": "projetos", "intro": "coisas que eu fiz." },
+    { "key": "estudos",  "title": "estudos",  "intro": "coisas que eu estou aprendendo." }
+  ]
+}

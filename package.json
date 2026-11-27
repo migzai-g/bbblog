@@ -1,0 +1,13 @@
+{
+  "name": "durcheinander",
+  "version": "1.0.0",
+  "private": true,
+  "description": "site estático do durcheinander (zero dependências)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node build.js --serve"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
